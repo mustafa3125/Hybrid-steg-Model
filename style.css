@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🔒 Encryption-Decryption Tool</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dark">
+  <header>
+    <h1>🔒 Secure Encryptor/Decryptor</h1>
+    <button id="modeToggle">🌞 Light Mode</button>
+  </header>
+
+  <!-- Progress Tracker -->
+  <div class="tracker">
+    <span id="step1">🔑 Hill Cipher</span> →
+    <span id="step2">🛡️ SDES</span> →
+    <span id="step3">🖼️ Stego Encode</span> →
+    <span id="step4">📂 Image Out</span> →
+    <span id="step5">🔓 Decrypt</span>
+  </div>
+
+  <!-- File & Key Inputs -->
+  <div class="input-section">
+    <label>📂 Upload File: <input type="file" name="file"></label><br>
+    <label>🔑 Enter Key: <input type="text" name="key"></label><br>
+  </div>
+
+  <!-- Buttons -->
+  <div class="btn-section">
+    <button class="encrypt">🔒 Encrypt</button>
+    <button class="decrypt">🔓 Decrypt</button>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
